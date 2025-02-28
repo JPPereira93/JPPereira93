@@ -8,7 +8,6 @@
 - 👨‍💻 All of my projects are available at my [Geospatial Workflows Repo](https://github.com/JPPereira93/geospatial-workflows). If you want to take a look, ask for collaboration invite!
 - 💬 Ask me about **InSAR, Susceptibility mapping, and Remote Sensing applications**
 - 📫 How to reach me: **joaopmpereira93@gmail.com** or [Linkedin](https://www.linkedin.com/in/joaopereirauc93/) 
-- 📄 Know about my experience: [My Resume](https://drive.google.com/file/d/1-45bOTb-ApCpdfBRRHcZiUq4ruGFoV-b/view?usp=sharing)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">

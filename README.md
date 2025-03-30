@@ -4,7 +4,7 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=jppereira93&label=Profile%20views&color=0e75b6&style=flat" alt="jppereira93" /> </p>
 
 - 🔭 I’m currently working on **Susceptibility Mapping, machine learning applied to Remote Sensing and python for remote sensing and GIS automation**
-- 🌱 I’m currently learning more about **DevOps** more specifically about best practices regarding Version control with **Git and Github and Docker containerization**
+- 🌱 I’m currently learning more about **DevOps** while taking the [IBM DevOps and Software Engineering Professional Certificate](https://www.coursera.org/professional-certificates/devops-and-software-engineering/?utm_medium=sem&utm_source=gg&utm_campaign=b2c_emea_x_multi_ftcof_career-academy_cx_dr_bau_gg_pmax_gc_s1_en_m_hyb_23-12_x&campaignid=20858198824&adgroupid=&device=c&keyword=&matchtype=&network=x&devicemodel=&creativeid=&assetgroupid=6484888893&targetid=&extensionid=&placement=&gad_source=1&gclid=Cj0KCQjw16O_BhDNARIsAC3i2GDb2_FXiQ7te07L6-kMSvrkkblLLCgsk91Vle8bw5KPJ1pNwCYkRTIaApghEALw_wcB)!
 - 👨‍💻 All of my projects are available at my [Geospatial Workflows Repo](https://github.com/JPPereira93/geospatial-workflows). If you want to take a look, ask for collaboration invite!
 - 💬 Ask me about **InSAR, Susceptibility mapping, and Remote Sensing applications**
 - 📫 How to reach me: **joaopmpereira93@gmail.com** or [Linkedin](https://www.linkedin.com/in/joaopereirauc93/) 

@@ -45,3 +45,4 @@
   <img align="center" src="https://github-readme-stats.vercel.app/api?username=jppereira93&show_icons=true&locale=en&theme=dark&cache_seconds=86400&pat=PAT_1" alt="jppereira93" />
 </p>
 
+[![GitHub stats](https://github-readme-stats.vercel.app/api?username=jppereira93)](https://github.com/anuraghazra/github-readme-stats)

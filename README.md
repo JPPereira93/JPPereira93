@@ -44,6 +44,6 @@
 <p>
 <img 
   align="center" 
-  src="https://github-readme-stats.vercel.app/api?username=jppereira93&show_icons=true&include_all_commits=true&count_private=true&cache_seconds=0&locale=en&theme=dark" 
+  src="https://github-readme-stats.vercel.app/api?username=jppereira93&show_icons=true&cache_seconds=0&locale=en&theme=dark" 
   alt="jppereira93" 
 /></p>

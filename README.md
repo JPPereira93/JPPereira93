@@ -4,11 +4,13 @@
 
 Coimbra, Portugal
 
-I build geospatial data pipelines and tools for working with satellite imagery. My background is in geology, and my work spans optical imagery, SAR/InSAR, time-series analysis, and machine learning for Earth observation.
+I trained as a geoscientist and now build tools for working with satellite imagery. I use optical and radar data to study how places change over time, and I contribute to the open-source tools I use for that work.
 
-## Professional focus
+## What I work on
 
-At **World from Space**, I lead Earth observation work and build geospatial data pipelines and machine learning workflows for environmental monitoring, hazard assessment, and infrastructure monitoring. [Professional background on LinkedIn](https://www.linkedin.com/in/joaopereirauc93/)
+At **World from Space**, I lead Earth observation projects. I’ve worked on mapping rural electrification in West Africa using nighttime satellite imagery and on training PyTorch models to pick out individual tree crowns in aerial, drone, and satellite images.
+
+Before that, at **Spotlite**, I worked on slope and wildfire susceptibility. I used InSAR, ground measurements, and weather records to study slope movement and wrote Python tools to automate parts of the mapping workflow.
 
 ## Featured projects
 
@@ -18,15 +20,17 @@ At **World from Space**, I lead Earth observation work and build geospatial data
 | [Zarr Time Series Viewer](https://github.com/JPPereira93/geolibre-zarr-timeseries-viewer) | GeoLibre plugin for exploring local and remote Zarr datasets over time. |
 | [pysatgeo](https://github.com/JPPereira93/pysatgeo) | Python package for common raster and vector operations. [View on PyPI](https://pypi.org/project/pysatgeo/). |
 
-## GeoLibre contributions
+## Open-source contributions
 
 I contribute to [GeoLibre](https://github.com/opengeos/GeoLibre), an open-source GIS. Selected work includes [Planet Open Data release search and map previews](https://github.com/opengeos/GeoLibre/pull/4135), [nearest-neighbor rendering for Cloud Optimized GeoTIFFs](https://github.com/opengeos/GeoLibre/pull/3989), and [search in the Processing toolbar](https://github.com/opengeos/GeoLibre/pull/3119).
 
+I also contributed [k-fold training and ensemble inference for segmentation models](https://github.com/opengeos/geoai/pull/943) to GeoAI, so model performance can be evaluated on held-out data and predictions can be combined across folds.
+
 ## Research
 
-My dissertation at the University of Coimbra explored how spectral information can help distinguish rock types in the Beiras Group of central Portugal. [Dissertation in the university repository](https://hdl.handle.net/10316/93603)
+For my MSc in Geosciences at the University of Coimbra, explored how spectral information can help distinguish rock types in the Beiras Group of central Portugal. [Dissertation in the university repository](https://hdl.handle.net/10316/93603)
 
-I co-authored a study that combined Landsat 8 imagery, field spectra, and machine learning for lithology mapping. [CATENA paper (2023)](https://doi.org/10.1016/j.catena.2022.106653) · [EGU presentation (2022)](https://doi.org/10.5194/egusphere-egu22-4678)
+I was the first author of a follow-up study that combined Landsat 8 imagery, field spectra, and machine learning for lithology mapping. [CATENA paper (2023)](https://doi.org/10.1016/j.catena.2022.106653) · [EGU presentation (2022)](https://doi.org/10.5194/egusphere-egu22-4678)
 
 ## Tools and formats
 

@@ -4,7 +4,7 @@
 
 Coimbra, Portugal
 
-<a href="https://www.linkedin.com/in/joaopereirauc93/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/linkedin/linkedin-original.svg" alt="" width="19" height="19" align="middle"> LinkedIn</a>
+[![LinkedIn](assets/linkedin-badge.svg)](https://www.linkedin.com/in/joaopereirauc93/)
 
 I trained as a geoscientist and now build tools for working with satellite imagery. I use optical and radar data to study how places change over time, and I contribute to the open-source tools I use for that work.
 

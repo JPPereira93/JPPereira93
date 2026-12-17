@@ -11,6 +11,7 @@ I trained as a geoscientist and now build tools for working with satellite image
 ## Featured projects
 
 - **[Copernicus EMS Rapid Mapping](https://github.com/JPPereira93/geolibre-copernicus-ems)** · GeoLibre plugin for exploring emergency mapping activations and bringing vector products and satellite imagery onto the map.
+  <br><a href="https://github.com/JPPereira93/geolibre-copernicus-ems"><img width="360" alt="Copernicus EMS plugin displaying the Aruba oil spill activation and mapped area of interest" src="assets/copernicus-ems-preview.png"></a>
 - **[Zarr Time Series Viewer](https://github.com/JPPereira93/geolibre-zarr-timeseries-viewer)** · Explore local and remote Zarr datasets and inspect how a pixel changes over time.
   <br><a href="https://github.com/JPPereira93/geolibre-zarr-timeseries-viewer"><img width="360" alt="Zarr Time Series Viewer showing a raster overlay and the pixel history panel in GeoLibre" src="https://raw.githubusercontent.com/JPPereira93/geolibre-zarr-timeseries-viewer/3bcb5f1570b092e582f4445ade21b4bb98991e98/geolibre-plugin/screenshots/generic-zarr-viewer.png"></a>
 - **[pysatgeo](https://github.com/JPPereira93/pysatgeo)** · Python tools for raster and vector operations. [View on PyPI](https://pypi.org/project/pysatgeo/).

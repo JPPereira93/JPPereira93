@@ -24,6 +24,8 @@ Before that, at **Spotlite**, I worked on slope and wildfire susceptibility. I u
 
 I contribute to [GeoLibre](https://github.com/opengeos/GeoLibre), an open-source GIS. Selected work includes [Planet Open Data release search and map previews](https://github.com/opengeos/GeoLibre/pull/4135), [nearest-neighbor rendering for Cloud Optimized GeoTIFFs](https://github.com/opengeos/GeoLibre/pull/3989), and [search in the Processing toolbar](https://github.com/opengeos/GeoLibre/pull/3119).
 
+I added [raster TileJSON imports](https://github.com/opengeos/GeoLibre/pull/2456) for loading tiled imagery from a TileJSON source and [opacity controls for continuous raster color ramps](https://github.com/opengeos/GeoLibre/pull/2531) for styling it.
+
 I also contributed [k-fold training and ensemble inference for segmentation models](https://github.com/opengeos/geoai/pull/943) to GeoAI, so model performance can be evaluated on held-out data and predictions can be combined across folds.
 
 ## Research

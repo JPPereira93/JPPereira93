@@ -28,7 +28,7 @@ I also contributed [k-fold training and ensemble inference for segmentation mode
 
 ## Research
 
-For my MSc in Geosciences at the University of Coimbra, explored how spectral information can help distinguish rock types in the Beiras Group of central Portugal. [Dissertation in the university repository](https://hdl.handle.net/10316/93603)
+For my MSc in Geosciences at the University of Coimbra, I explored how spectral information can help distinguish rock types in the Beiras Group of central Portugal. [Dissertation in the university repository](https://hdl.handle.net/10316/93603)
 
 I was the first author of a follow-up study that combined Landsat 8 imagery, field spectra, and machine learning for lithology mapping. [CATENA paper (2023)](https://doi.org/10.1016/j.catena.2022.106653) · [EGU presentation (2022)](https://doi.org/10.5194/egusphere-egu22-4678)
 

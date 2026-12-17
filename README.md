@@ -4,21 +4,21 @@
 
 Coimbra, Portugal
 
+<a href="https://www.linkedin.com/in/joaopereirauc93/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/linkedin/linkedin-original.svg" alt="" width="19" height="19" align="middle"> LinkedIn</a>
+
 I trained as a geoscientist and now build tools for working with satellite imagery. I use optical and radar data to study how places change over time, and I contribute to the open-source tools I use for that work.
+
+## Featured projects
+
+- **[Copernicus EMS Rapid Mapping](https://github.com/JPPereira93/geolibre-copernicus-ems)** · GeoLibre plugin for exploring emergency mapping activations and bringing vector products and satellite imagery onto the map.
+- **[Zarr Time Series Viewer](https://github.com/JPPereira93/geolibre-zarr-timeseries-viewer)** · Explore local and remote Zarr datasets and inspect how a pixel changes over time.
+- **[pysatgeo](https://github.com/JPPereira93/pysatgeo)** · Python tools for raster and vector operations. [View on PyPI](https://pypi.org/project/pysatgeo/).
 
 ## What I work on
 
 At **World from Space**, I lead Earth observation projects. I’ve worked on mapping rural electrification in West Africa using nighttime satellite imagery and on training PyTorch models to pick out individual tree crowns in aerial, drone, and satellite images.
 
 Before that, at **Spotlite**, I worked on slope and wildfire susceptibility. I used InSAR, ground measurements, and weather records to study slope movement and wrote Python tools to automate parts of the mapping workflow.
-
-## Featured projects
-
-| Project | What it does |
-| --- | --- |
-| [Copernicus EMS Rapid Mapping](https://github.com/JPPereira93/geolibre-copernicus-ems) | GeoLibre plugin for exploring emergency mapping activations and bringing areas of interest, vector products, and satellite imagery onto the map. |
-| [Zarr Time Series Viewer](https://github.com/JPPereira93/geolibre-zarr-timeseries-viewer) | GeoLibre plugin for exploring local and remote Zarr datasets over time. |
-| [pysatgeo](https://github.com/JPPereira93/pysatgeo) | Python package for common raster and vector operations. [View on PyPI](https://pypi.org/project/pysatgeo/). |
 
 ## Open-source contributions
 
@@ -41,5 +41,3 @@ Python, GDAL, Rasterio, Xarray, GeoPandas, and PyTorch. I work with STAC catalog
 ![Most-used languages](https://github-readme-stats.vercel.app/api/top-langs?username=jppereira93&show_icons=true&locale=en&layout=compact&theme=dark)
 
 ![GitHub contribution stats](https://github-readme-stats.vercel.app/api?username=jppereira93&show_icons=true&cache_seconds=0&locale=en&theme=dark)
-
-[LinkedIn](https://www.linkedin.com/in/joaopereirauc93/)

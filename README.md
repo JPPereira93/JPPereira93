@@ -32,4 +32,10 @@ I co-authored a study that combined Landsat 8 imagery, field spectra, and machin
 
 Python, GDAL, Rasterio, Xarray, GeoPandas, and PyTorch. I work with STAC catalogs, Cloud Optimized GeoTIFFs, Zarr, and GeoParquet.
 
+## GitHub activity
+
+![Most-used languages](https://github-readme-stats.vercel.app/api/top-langs?username=jppereira93&show_icons=true&locale=en&layout=compact&theme=dark)
+
+![GitHub contribution stats](https://github-readme-stats.vercel.app/api?username=jppereira93&show_icons=true&cache_seconds=0&locale=en&theme=dark)
+
 [LinkedIn](https://www.linkedin.com/in/joaopereirauc93/)

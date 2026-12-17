@@ -1,8 +1,14 @@
 # João Pereira
 
-**Geospatial scientist · Earth observation data engineering · Remote sensing**
+**Earth observation technical lead · Remote sensing scientist**
+
+Coimbra, Portugal
 
 I build geospatial data pipelines and tools for working with satellite imagery. My background is in geology, and my work spans optical imagery, SAR/InSAR, time-series analysis, and machine learning for Earth observation.
+
+## Professional focus
+
+At **World from Space**, I lead Earth observation work and build geospatial data pipelines and machine learning workflows for environmental monitoring, hazard assessment, and infrastructure monitoring. [Professional background on LinkedIn](https://www.linkedin.com/in/joaopereirauc93/)
 
 ## Featured projects
 
@@ -15,6 +21,12 @@ I build geospatial data pipelines and tools for working with satellite imagery. 
 ## GeoLibre contributions
 
 I contribute to [GeoLibre](https://github.com/opengeos/GeoLibre), an open-source GIS. Selected work includes [Planet Open Data release search and map previews](https://github.com/opengeos/GeoLibre/pull/4135), [nearest-neighbor rendering for Cloud Optimized GeoTIFFs](https://github.com/opengeos/GeoLibre/pull/3989), and [search in the Processing toolbar](https://github.com/opengeos/GeoLibre/pull/3119).
+
+## Research
+
+My dissertation at the University of Coimbra explored how spectral information can help distinguish rock types in the Beiras Group of central Portugal. [Dissertation in the university repository](https://hdl.handle.net/10316/93603)
+
+I co-authored a study that combined Landsat 8 imagery, field spectra, and machine learning for lithology mapping. [CATENA paper (2023)](https://doi.org/10.1016/j.catena.2022.106653) · [EGU presentation (2022)](https://doi.org/10.5194/egusphere-egu22-4678)
 
 ## Tools and formats
 

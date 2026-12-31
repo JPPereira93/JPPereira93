@@ -42,6 +42,6 @@ Python, GDAL, Rasterio, Xarray, GeoPandas, and PyTorch. I work with STAC catalog
 
 ## GitHub activity
 
-![Most-used languages](https://github-readme-stats.vercel.app/api/top-langs?username=jppereira93&show_icons=true&locale=en&layout=compact&theme=dark)
+![Most-used languages](https://github-stats-extended.vercel.app/api/top-langs?username=JPPereira93&show_icons=true&locale=en&layout=compact&theme=dark)
 
-![GitHub contribution stats](https://github-readme-stats.vercel.app/api?username=jppereira93&show_icons=true&cache_seconds=0&locale=en&theme=dark)
+![GitHub contribution stats](https://github-stats-extended.vercel.app/api?username=JPPereira93&show_icons=true&locale=en&theme=dark)
